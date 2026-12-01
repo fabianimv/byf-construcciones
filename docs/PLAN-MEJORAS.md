@@ -100,7 +100,7 @@ Motivo: a don Fabián le avisaron de una persona que habría usado una tarjeta a
 - Corrección: `main` recorta el desborde horizontal de las animaciones AOS (antes la página se ensanchaba en móvil/tablet y el botón del menú quedaba corrido).
 - Pregunta frecuente "¿Cómo sé que estoy hablando con ByF Construcciones?" (también en el JSON-LD `FAQPage`), enlace en el footer y nota en `llms.txt`.
 - Disuasión de copia en fotos (sin clic derecho, arrastre ni menú de mantener presionado en iOS). No impide capturas de pantalla: la protección real es el sello.
-- Pendiente (falta el dato): nombres y foto del equipo familiar, y a nombre de quién se reciben las transferencias, para publicarlo en `#verificar`.
+- Pendiente (falta el dato): nombres y foto del equipo de maestros, y a nombre de quién se reciben las transferencias, para publicarlo en `#verificar`.
 
 ## Pendientes en el Perfil de Google (los hace el dueño)
 - Subir fotos de obras al perfil (las de `assets/images/obras/`).
