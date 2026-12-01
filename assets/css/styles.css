@@ -1151,6 +1151,115 @@ header.scrolled {
     padding: 0 25px 20px;
 }
 
+.faq-item p a {
+    color: var(--primary-color);
+    font-weight: 600;
+    text-decoration: underline;
+}
+
+/* Aviso antiestafa */
+.verify {
+    padding: var(--section-padding);
+    background-color: var(--bg-soft);
+}
+
+.verify-box {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 40px;
+    background-color: #fff;
+    border: 1px solid #e5e7e9;
+    border-top: 5px solid var(--secondary-color);
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+}
+
+.verify-header {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+    margin-bottom: 28px;
+}
+
+.verify-icon {
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-color: rgba(230, 126, 34, 0.12);
+    color: var(--secondary-color);
+    font-size: 1.6rem;
+}
+
+.verify-header h2 {
+    font-size: clamp(1.5rem, 3vw, 2rem);
+    line-height: 1.25;
+    color: var(--primary-color);
+    margin-bottom: 8px;
+}
+
+.verify-header p {
+    color: #555;
+    font-size: 1.05rem;
+}
+
+.verify-list {
+    list-style: none;
+    display: grid;
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.verify-list li {
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+    color: #444;
+}
+
+.verify-list i {
+    flex-shrink: 0;
+    width: 22px;
+    margin-top: 4px;
+    text-align: center;
+    color: var(--primary-color);
+}
+
+.verify-list strong {
+    color: var(--primary-color);
+}
+
+.nowrap {
+    white-space: nowrap;
+}
+
+.verify-note {
+    padding: 16px 20px;
+    margin-bottom: 24px;
+    background-color: #fff6ec;
+    border-left: 4px solid var(--secondary-color);
+    border-radius: 6px;
+    color: #5a3410;
+    font-weight: 600;
+}
+
+.verify-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+/* Disuasión de copia en las fotos (el sello de agua es la protección real) */
+main img,
+.lightbox img {
+    -webkit-user-drag: none;
+    -webkit-touch-callout: none;
+    user-select: none;
+}
+
 /* Responsive design improvements */
 @media (max-width: 992px) {
     .contact-info {
@@ -1555,9 +1664,19 @@ header.scrolled {
 
     .hero-cta .btn,
     .cta-final-buttons .btn,
+    .verify-actions .btn,
     .section-cta .btn,
     .about-content > .btn {
         width: 100%;
+    }
+
+    .verify-box {
+        padding: 28px 20px;
+    }
+
+    .verify-header {
+        flex-direction: column;
+        gap: 14px;
     }
 
     .cta-final-buttons {

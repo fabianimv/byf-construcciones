@@ -90,6 +90,15 @@ Se seleccionaron 35 de 69 fotos (se descartaron duplicados, desenfocadas y detal
 - Footer con línea "Macul, Santiago · Lu–Vi 9:00–18:00 · Sá 9:00–13:00" y texto actualizado.
 - FAQ y FAQPage JSON-LD con la nota de valores; JSON-LD con `founder` (Fabián Muñoz Andaur); `llms.txt` actualizado.
 
+### Fase 8 — Protección contra suplantación ✅
+Motivo: a don Fabián le avisaron de una persona que habría usado una tarjeta a nombre de ByF para cobrar un trabajo sin pertenecer al equipo.
+- Sello de agua en las 43 fotos (y sus variantes WebP): placa abajo a la derecha con logo, nombre, teléfono y sitio, más el dominio semitransparente en el medio (algo sobre el centro, para no tapar los títulos de la galería) para que recortar la esquina no baste. Metadatos EXIF de autoría y copyright.
+- `scripts/marca_agua.py`: sella fotos nuevas y regenera `.webp` y `-800.webp`; no duplica el sello.
+- Sección "Verifique que habla con ByF Construcciones" (`#verificar`): número único oficial, presupuestos en persona con don Fabián, confirmar antes de pagar, botón "Verificar por WhatsApp" con mensaje prellenado.
+- Pregunta frecuente "¿Cómo sé que estoy hablando con ByF Construcciones?" (también en el JSON-LD `FAQPage`), enlace en el footer y nota en `llms.txt`.
+- Disuasión de copia en fotos (sin clic derecho, arrastre ni menú de mantener presionado en iOS). No impide capturas de pantalla: la protección real es el sello.
+- Pendiente (falta el dato): nombres y foto del equipo familiar, y a nombre de quién se reciben las transferencias, para publicarlo en `#verificar`.
+
 ## Pendientes en el Perfil de Google (los hace el dueño)
 - Subir fotos de obras al perfil (las de `assets/images/obras/`).
 - Agregar los servicios en el perfil.

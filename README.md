@@ -23,14 +23,19 @@ byf-construcciones/
 │           ├── electricidad/
 │           ├── fachadas/
 │           └── comercial/
+├── scripts/marca_agua.py       # Sello de agua para las fotos
 ├── docs/PLAN-MEJORAS.md        # Plan de mejoras por fases
 └── .github/workflows/deploy.yml # Despliegue automático
 ```
 
 ## Cómo agregar una foto de obra
 
-1. Optimiza la foto: máximo 1600 px de ancho o alto, formato JPEG.
-2. Guárdala en la carpeta de su categoría dentro de `assets/images/obras/`.
+1. Guarda la foto original (JPEG, sin sello) en la carpeta de su categoría dentro de `assets/images/obras/`.
+2. Ejecuta `python3 scripts/marca_agua.py` (requiere `pip install Pillow`). El script:
+   - corrige la orientación y la deja en máx. 1600 px;
+   - agrega el sello de ByF (logo, teléfono y sitio) y los metadatos de autoría;
+   - genera las versiones `.webp` y `-800.webp`.
+   Las fotos que ya tienen sello se saltan, así que se puede correr varias veces.
 3. En `index.html`, copia una tarjeta `.project-card` existente y ajusta:
    - `src`: ruta de la nueva foto.
    - `alt`: descripción breve de la obra.

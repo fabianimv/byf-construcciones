@@ -552,6 +552,17 @@ style.textContent = fadeInAnimation;
 document.head.appendChild(style);
 
 // ========================================
+// DISUASIÓN DE COPIA DE FOTOS
+// ========================================
+// No impide una captura de pantalla; lo que protege de verdad es el sello
+// de agua con el número oficial que llevan todas las fotos.
+['contextmenu', 'dragstart'].forEach(evento => {
+    document.addEventListener(evento, (e) => {
+        if (e.target instanceof HTMLImageElement) e.preventDefault();
+    });
+});
+
+// ========================================
 // AÑO DINÁMICO (COPYRIGHT)
 // ========================================
 const yearEl = document.getElementById('year');
