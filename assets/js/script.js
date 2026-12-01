@@ -58,6 +58,8 @@ if (hamburger && navMenu) {
         navMenu.classList.toggle('active');
         const isOpen = navMenu.classList.contains('active');
         hamburger.setAttribute('aria-expanded', String(isOpen));
+        // Oculta la franja de aviso para que el menú calce bajo el header
+        header.classList.toggle('menu-open', isOpen);
         
         // Prevent body scroll when menu is open
         document.body.style.overflow = isOpen ? 'hidden' : '';
@@ -69,6 +71,7 @@ if (hamburger && navMenu) {
             hamburger.classList.remove('active');
             navMenu.classList.remove('active');
             hamburger.setAttribute('aria-expanded', 'false');
+            header.classList.remove('menu-open');
             document.body.style.overflow = '';
         });
     });

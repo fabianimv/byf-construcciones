@@ -25,6 +25,13 @@ body {
     background-color: #fafafa;
 }
 
+/* Las animaciones AOS (fade-left/right) desplazan bloques fuera de pantalla antes
+   de animarlos; sin esto la página se ensancha en móvil y el menú queda corrido */
+main {
+    overflow-x: hidden;
+    overflow-x: clip;
+}
+
 a {
     text-decoration: none;
     color: inherit;
@@ -173,6 +180,68 @@ header.scrolled {
     box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
 }
 
+/* Franja de aviso sobre el menú: visible al cargar, se oculta al hacer scroll */
+.notice-bar {
+    background-color: #1a252f;
+    color: white;
+    font-size: 0.92rem;
+    line-height: 1.35;
+    max-height: 90px;
+    overflow: hidden;
+    transition: max-height 0.3s ease, opacity 0.3s ease;
+}
+
+header.scrolled .notice-bar,
+header.menu-open .notice-bar {
+    max-height: 0;
+    opacity: 0;
+}
+
+.notice-bar-inner {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px 14px;
+    padding-top: 9px;
+    padding-bottom: 9px;
+    text-align: center;
+}
+
+.notice-bar-inner > i {
+    flex-shrink: 0;
+    color: var(--secondary-color);
+    font-size: 1rem;
+}
+
+.notice-extra {
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.notice-link {
+    flex-shrink: 0;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: #f5b041;
+    font-weight: 700;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    white-space: nowrap;
+}
+
+.notice-link i {
+    font-size: 0.8em;
+    transition: transform 0.2s ease;
+}
+
+.notice-link:hover {
+    color: white;
+}
+
+.notice-link:hover i {
+    transform: translateX(3px);
+}
+
 .header-container {
     display: flex;
     justify-content: space-between;
@@ -298,7 +367,7 @@ header.scrolled {
 .hero {
     position: relative;
     min-height: 100vh;
-    padding: 130px 0 80px;
+    padding: 170px 0 80px;
     display: flex;
     align-items: center;
     overflow: hidden;
@@ -1682,7 +1751,19 @@ main img,
     }
 
     .hero {
-        padding: 120px 0 60px;
+        padding: 160px 0 60px;
+    }
+
+    .notice-bar {
+        font-size: 0.85rem;
+    }
+
+    .notice-bar-inner {
+        gap: 8px;
+    }
+
+    .notice-extra {
+        display: none;
     }
 
     .hero-cta {
