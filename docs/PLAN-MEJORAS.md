@@ -95,6 +95,7 @@ Motivo: a don Fabián le avisaron de una persona que habría usado una tarjeta a
 - Sello de agua en las 43 fotos (y sus variantes WebP): placa abajo a la derecha con logo, nombre, teléfono y sitio, más el dominio semitransparente en el medio (algo sobre el centro, para no tapar los títulos de la galería) para que recortar la esquina no baste. Metadatos EXIF de autoría y copyright.
 - `scripts/marca_agua.py`: sella fotos nuevas y regenera `.webp` y `-800.webp`; no duplica el sello.
 - Sección "Verifique que habla con ByF Construcciones" (`#verificar`): número único oficial, presupuestos en persona con don Fabián, confirmar antes de pagar, botón "Verificar por WhatsApp" con mensaje prellenado.
+- Aviso destacado "ByF Construcciones NO pide reserva de dinero" en `#verificar` (el supuesto estafador pedía una reserva), también en el paso "Visita y presupuesto", en la pregunta frecuente "¿Piden una reserva de dinero?" y en `llms.txt`.
 - Pregunta frecuente "¿Cómo sé que estoy hablando con ByF Construcciones?" (también en el JSON-LD `FAQPage`), enlace en el footer y nota en `llms.txt`.
 - Disuasión de copia en fotos (sin clic derecho, arrastre ni menú de mantener presionado en iOS). No impide capturas de pantalla: la protección real es el sello.
 - Pendiente (falta el dato): nombres y foto del equipo familiar, y a nombre de quién se reciben las transferencias, para publicarlo en `#verificar`.
