@@ -47,4 +47,6 @@ byf-construcciones/
 
 Cada push a `main` despliega el sitio en GitHub Pages mediante GitHub Actions (`.github/workflows/deploy.yml`).
 
+En `index.html`, el CSS y el JS se cargan con `?v=dev`; al desplegar, el workflow lo reemplaza por el commit para que los navegadores no usen una copia vieja guardada en caché.
+
 Para configurarlo por primera vez: en el repositorio, ve a Settings > Pages y elige "GitHub Actions" como fuente.

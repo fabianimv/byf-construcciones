@@ -423,7 +423,8 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
 
         if (target) {
             e.preventDefault();
-            const headerOffset = 80;
+            // Alto real del header fijo (incluye la franja de aviso)
+            const headerOffset = header.offsetHeight;
             const elementPosition = target.getBoundingClientRect().top;
             const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
 

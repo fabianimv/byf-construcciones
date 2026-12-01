@@ -25,6 +25,10 @@ body {
     background-color: #fafafa;
 }
 
+html {
+    scroll-padding-top: 140px;
+}
+
 /* Las animaciones AOS (fade-left/right) desplazan bloques fuera de pantalla antes
    de animarlos; sin esto la página se ensancha en móvil y el menú queda corrido */
 main {
@@ -176,11 +180,16 @@ header {
 }
 
 header.scrolled {
-    padding: 5px 0;
     box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
 }
 
-/* Franja de aviso sobre el menú: visible al cargar, se oculta al hacer scroll */
+header.scrolled > .container {
+    padding-top: 5px;
+    padding-bottom: 5px;
+}
+
+/* Franja de aviso sobre el menú: siempre visible, pegada al header fijo.
+   Solo se oculta mientras el menú móvil está abierto. */
 .notice-bar {
     background-color: #1a252f;
     color: white;
@@ -191,7 +200,6 @@ header.scrolled {
     transition: max-height 0.3s ease, opacity 0.3s ease;
 }
 
-header.scrolled .notice-bar,
 header.menu-open .notice-bar {
     max-height: 0;
     opacity: 0;
@@ -222,7 +230,7 @@ header.menu-open .notice-bar {
     display: inline-flex;
     align-items: center;
     gap: 6px;
-    color: #f5b041;
+    color: #5dade2;
     font-weight: 700;
     text-decoration: underline;
     text-underline-offset: 3px;
@@ -2038,5 +2046,16 @@ picture {
         animation-iteration-count: 1 !important;
         transition-duration: 0.01ms !important;
         scroll-behavior: auto !important;
+    }
+}
+
+/* Celulares chicos: el aviso en una sola línea */
+@media (max-width: 360px) {
+    .notice-bar {
+        font-size: 0.8rem;
+    }
+
+    .notice-bar-inner > i {
+        display: none;
     }
 }
